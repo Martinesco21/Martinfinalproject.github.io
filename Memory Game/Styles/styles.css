@@ -1,0 +1,45 @@
+.header {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Fredoka One', sans-serif;
+    text-align: center;
+    font-size: 3em;
+    color: #333;  
+}
+.input{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    justify-content: center;
+    font-family: 'Fredoka One', sans-serif;
+    text-align: center;
+    font-size: 3em;
+    color: #333;
+}
+.playButton{
+    margin-top: 1em;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    font-family: 'Fredoka One', sans-serif;
+    text-align: center;
+    font-size: 3em;
+    color: #333;
+    
+    
+}
+.playbutton:enabled:hover{
+    background-color: blue;
+}
+.playbutton:disabled:hover{
+    background-color: grey;
+}
+

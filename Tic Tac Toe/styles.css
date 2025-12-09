@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: grey;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#status {
+    margin: 15px;
+    font-size: 24px;
+}
+
+.cell:active {
+    background-color: #ddd;
+}
+
+.button {
+    color: red;
+    cursor: pointer;
+    padding: 10px 20px;
+    background-color: yellow;
+
+}
+
+@media (max-width: 600px) {
+    .cell {
+        width: 80px;
+        height: 80px;
+        font-size: 1.5em;
+    }
+}
+
+.button:hover {
+    background-color: blue;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 100px);
+    grid-gap: 10px;
+    width: min(90vw, 300px);
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border: 2px solid #333;
+    font-size: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.player-x{
+    background-color: red;
+}
+
+.player-o{
+    background-color: blue;
+}
+
+.winner{
+    background-color: yellow;
+}

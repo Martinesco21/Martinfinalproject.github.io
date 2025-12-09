@@ -1,0 +1,5 @@
+In this project I decided to add a voice over message for old users. Maybe when they open google
+for the first time they dont know what to do and I added a voice over message when the user clicks the screen
+that tells them to type their search in the box. This way I can give clear instructions to the users
+that use the page for the first time. I didnt add a video showing how it works because when playing the video
+the message is not captured by gifcap.
